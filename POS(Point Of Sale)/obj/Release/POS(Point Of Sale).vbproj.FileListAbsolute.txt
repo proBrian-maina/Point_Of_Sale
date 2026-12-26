@@ -1,0 +1,12 @@
+C:\Users\user\Desktop\CDACC-Visualbasic-NET-24450\POS(Point Of Sale)\POS(Point Of Sale)\bin\Release\POS(Point Of Sale).exe.config
+C:\Users\user\Desktop\CDACC-Visualbasic-NET-24450\POS(Point Of Sale)\POS(Point Of Sale)\bin\Release\POS(Point Of Sale).exe
+C:\Users\user\Desktop\CDACC-Visualbasic-NET-24450\POS(Point Of Sale)\POS(Point Of Sale)\bin\Release\POS(Point Of Sale).pdb
+C:\Users\user\Desktop\CDACC-Visualbasic-NET-24450\POS(Point Of Sale)\POS(Point Of Sale)\bin\Release\POS(Point Of Sale).xml
+C:\Users\user\Desktop\CDACC-Visualbasic-NET-24450\POS(Point Of Sale)\POS(Point Of Sale)\obj\Release\POS(Point Of Sale).vbproj.AssemblyReference.cache
+C:\Users\user\Desktop\CDACC-Visualbasic-NET-24450\POS(Point Of Sale)\POS(Point Of Sale)\obj\Release\POS_Point_Of_Sale_.Form1.resources
+C:\Users\user\Desktop\CDACC-Visualbasic-NET-24450\POS(Point Of Sale)\POS(Point Of Sale)\obj\Release\POS_Point_Of_Sale_.Resources.resources
+C:\Users\user\Desktop\CDACC-Visualbasic-NET-24450\POS(Point Of Sale)\POS(Point Of Sale)\obj\Release\POS(Point Of Sale).vbproj.GenerateResource.cache
+C:\Users\user\Desktop\CDACC-Visualbasic-NET-24450\POS(Point Of Sale)\POS(Point Of Sale)\obj\Release\POS(Point Of Sale).vbproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\CDACC-Visualbasic-NET-24450\POS(Point Of Sale)\POS(Point Of Sale)\obj\Release\POS(Point Of Sale).exe
+C:\Users\user\Desktop\CDACC-Visualbasic-NET-24450\POS(Point Of Sale)\POS(Point Of Sale)\obj\Release\POS(Point Of Sale).xml
+C:\Users\user\Desktop\CDACC-Visualbasic-NET-24450\POS(Point Of Sale)\POS(Point Of Sale)\obj\Release\POS(Point Of Sale).pdb
